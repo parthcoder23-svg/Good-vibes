@@ -1,0 +1,7 @@
+{
+  "name": "Good Vibes Beauty Spa & Academy",
+  "description": "Premium beauty salon and academy in Sarjapura, Bangalore offering luxury spa, hair, and makeup services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
